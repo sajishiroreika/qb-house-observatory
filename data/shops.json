@@ -1,143 +1,39 @@
 {
-  "updated_at": "2026-12-31T19:18:00+09:00",
+  "updated_at": "2027-01-01T08:25:14+09:00",
   "source": "https://www.qbhouse.co.jp/search/",
-  "count": 17,
+  "count": 4,
   "shops": [
     {
-      "name": "イオンモール沖縄ライカム店",
-      "wait": 2,
-      "chairs": 3,
-      "ratio": 0.667,
-      "open": true,
-      "url": "https://www.qbhouse.co.jp/search/652"
-    },
-    {
-      "name": "アリオ葛西店",
-      "wait": 1,
-      "chairs": 3,
-      "ratio": 0.333,
-      "open": true,
-      "url": "https://www.qbhouse.co.jp/search/569"
-    },
-    {
-      "name": "イオンモール京都五条店",
-      "wait": 1,
-      "chairs": 3,
-      "ratio": 0.333,
-      "open": true,
-      "url": "https://www.qbhouse.co.jp/search/682"
-    },
-    {
-      "name": "イオンモール浦和美園店",
-      "wait": 1,
-      "chairs": 3,
-      "ratio": 0.333,
-      "open": true,
-      "url": "https://www.qbhouse.co.jp/search/368"
-    },
-    {
-      "name": "アクロスモール新鎌ヶ谷店",
+      "name": "イオンモール伊達店",
       "wait": 0,
       "chairs": 2,
       "ratio": 0.0,
       "open": true,
-      "url": "https://www.qbhouse.co.jp/search/400"
+      "url": "https://www.qbhouse.co.jp/search/908"
     },
     {
-      "name": "アリオ亀有店",
-      "wait": 0,
-      "chairs": 3,
-      "ratio": 0.0,
-      "open": true,
-      "url": "https://www.qbhouse.co.jp/search/762"
-    },
-    {
-      "name": "イオンスタイル南砂店",
-      "wait": 0,
-      "chairs": 3,
-      "ratio": 0.0,
-      "open": true,
-      "url": "https://www.qbhouse.co.jp/search/143"
-    },
-    {
-      "name": "イオンモール千葉ニュータウン店",
-      "wait": 0,
-      "chairs": 3,
-      "ratio": 0.0,
-      "open": true,
-      "url": "https://www.qbhouse.co.jp/search/365"
-    },
-    {
-      "name": "イオンモール苫小牧店",
-      "wait": 0,
-      "chairs": 4,
-      "ratio": 0.0,
-      "open": true,
-      "url": "https://www.qbhouse.co.jp/search/310"
-    },
-    {
-      "name": "イトーヨーカドー曳舟店",
+      "name": "イオンモール四日市北店",
       "wait": 0,
       "chairs": 2,
       "ratio": 0.0,
       "open": true,
-      "url": "https://www.qbhouse.co.jp/search/524"
+      "url": "https://www.qbhouse.co.jp/search/819"
     },
     {
-      "name": "カナートモール和泉府中店",
+      "name": "イオンモール熱田店",
       "wait": 0,
-      "chairs": 3,
+      "chairs": 1,
       "ratio": 0.0,
       "open": true,
-      "url": "https://www.qbhouse.co.jp/search/759"
+      "url": "https://www.qbhouse.co.jp/search/602"
     },
     {
-      "name": "サンエーつかざんシティ店",
-      "wait": 0,
-      "chairs": 2,
-      "ratio": 0.0,
-      "open": true,
-      "url": "https://www.qbhouse.co.jp/search/876"
-    },
-    {
-      "name": "セブンパークアリオ柏店",
+      "name": "イオンモール盛岡南店",
       "wait": 0,
       "chairs": 2,
       "ratio": 0.0,
       "open": true,
-      "url": "https://www.qbhouse.co.jp/search/676"
-    },
-    {
-      "name": "セルバ店",
-      "wait": 0,
-      "chairs": 3,
-      "ratio": 0.0,
-      "open": true,
-      "url": "https://www.qbhouse.co.jp/search/760"
-    },
-    {
-      "name": "ベイシア市原八幡店",
-      "wait": 0,
-      "chairs": 2,
-      "ratio": 0.0,
-      "open": true,
-      "url": "https://www.qbhouse.co.jp/search/376"
-    },
-    {
-      "name": "ベイシア浜松都田テクノ店",
-      "wait": 0,
-      "chairs": 3,
-      "ratio": 0.0,
-      "open": true,
-      "url": "https://www.qbhouse.co.jp/search/247"
-    },
-    {
-      "name": "京成船橋駅店",
-      "wait": 0,
-      "chairs": 3,
-      "ratio": 0.0,
-      "open": true,
-      "url": "https://www.qbhouse.co.jp/search/506"
+      "url": "https://www.qbhouse.co.jp/search/382"
     }
   ]
 }
